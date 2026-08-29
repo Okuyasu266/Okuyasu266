@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Harinarayanan (Hari) Sreekanth
 
-I'm a **15-year-old software engineer** passionate about **coding, programming, soccer, and MMA**. I love building projects, learning new technologies, and connecting with other developers.  
+I'm a **15-year-old software engineer** passionate about **coding, programming, soccer, and Engineering**. I love building projects, learning new technologies, and connecting with other developers.  
 
 💻 **Let's talk!**  
 
@@ -14,9 +14,10 @@ I'm a **15-year-old software engineer** passionate about **coding, programming, 
 ---
 
 ### ⚡ Interests
-- Programming & Coding  
+- Programming, Web Development, and Coding
 - Soccer  
-- MMA  
+- Aerospace Engineering
+- Chemical Engineering
 
 ---
 
