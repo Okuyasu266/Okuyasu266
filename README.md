@@ -13,14 +13,6 @@ I'm a **15-year-old software engineer** passionate about **coding, programming, 
 
 ---
 
-### ⚡ Interests
-- Programming, Web Development, and Coding
-- Soccer  
-- Aerospace Engineering
-- Chemical Engineering
-
----
-
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,react,nodejs,flask,git,blender,firebase,supabase" />
 </p>
